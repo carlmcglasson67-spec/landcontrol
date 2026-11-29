@@ -1,6 +1,6 @@
 {
   "_about": "LandControl daily watch log. Every source the daily scan has seen, so nothing is covered twice. Not served on the site. Status: published | tracker | roundup | logged | ignored.",
-  "lastRun": "2026-11-28",
+  "lastRun": "2026-11-29",
   "items": [
     {
       "date": "2026-06-08",
@@ -207,6 +207,12 @@
       "date": "2026-11-24",
       "url": "https://hmlandregistry.blog.gov.uk/2026/11/24/enabling-estate-agents-to-speed-up-transactions/",
       "title": "HMLR blog 24 Nov: guest post on estate agents and legal packs (no contractual control content)",
+      "status": "ignored"
+    },
+    {
+      "date": "2026-06-19",
+      "url": "https://www.hlc.com/en/publications/new-contractual-controls-regime-in-england-and-wales-latest-update",
+      "title": "Hogan Lovells briefing (19 Jun 2026): overview of SI 2026/615, pre-dates PG84, nothing new",
       "status": "ignored"
     }
   ]
