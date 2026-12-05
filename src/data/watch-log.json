@@ -1,6 +1,6 @@
 {
   "_about": "LandControl daily watch log. Every source the daily scan has seen, so nothing is covered twice. Not served on the site. Status: published | tracker | roundup | logged | ignored.",
-  "lastRun": "2026-12-04",
+  "lastRun": "2026-12-05",
   "items": [
     {
       "date": "2026-06-08",
@@ -213,6 +213,24 @@
       "date": "2026-06-19",
       "url": "https://www.hlc.com/en/publications/new-contractual-controls-regime-in-england-and-wales-latest-update",
       "title": "Hogan Lovells briefing (19 Jun 2026): overview of SI 2026/615, pre-dates PG84, nothing new",
+      "status": "ignored"
+    },
+    {
+      "date": "2026-12-05",
+      "url": "https://eg.mydigitalpublication.co.uk/publication/?i=874451&article_id=5247566&view=articleBrowser",
+      "title": "Estates Gazette 5 Dec issue item 'Contractual control' (could not be read: paywalled digital edition; recheck if an official development is reported elsewhere)",
+      "status": "logged"
+    },
+    {
+      "date": "2026-11-24",
+      "url": "https://www.dacbeachcroft.com/en/What-we-think/HM-Land-Registry-consults-on-increased-accessibility-of-its-data",
+      "title": "DAC Beachcroft on HMLR data-access consultation (no contractual control content)",
+      "status": "ignored"
+    },
+    {
+      "date": "2026-11-19",
+      "url": "https://www.legal500.com/intelligence/united-kingdom/real-estate-and-construction/land-ownership-in-the-spotlight-hm-land-registrys-next-steps-on-transparency",
+      "title": "HSF Kramer (Legal 500) summary of PG 84 and scenarios (re-report of known guidance)",
       "status": "ignored"
     }
   ]
