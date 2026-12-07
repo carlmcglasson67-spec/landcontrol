@@ -1,6 +1,6 @@
 {
   "_about": "LandControl daily watch log. Every source the daily scan has seen, so nothing is covered twice. Not served on the site. Status: published | tracker | roundup | logged | ignored.",
-  "lastRun": "2026-12-06",
+  "lastRun": "2026-12-07",
   "items": [
     {
       "date": "2026-06-08",
@@ -183,7 +183,8 @@
       "date": "2026-11-18",
       "url": "https://www.dacbeachcroft.com/en/What-we-think/Contractual-controls-practical-steps-for-developers-and-landowners-following-HMLRs-new-guidance",
       "title": "DAC Beachcroft post-PG 84 checklist: involve surveyors early so spatial file matches agreement plan; variations/assignments/terminations most easily missed; following guidance not itself a reasonable-excuse defence",
-      "status": "roundup"
+      "status": "roundup",
+      "page": "/news/contractual-control-watch-2026-12-07/"
     },
     {
       "date": "2026-11-20",
@@ -231,6 +232,37 @@
       "date": "2026-11-19",
       "url": "https://www.legal500.com/intelligence/united-kingdom/real-estate-and-construction/land-ownership-in-the-spotlight-hm-land-registrys-next-steps-on-transparency",
       "title": "HSF Kramer (Legal 500) summary of PG 84 and scenarios (re-report of known guidance)",
+      "status": "ignored"
+    },
+    {
+      "date": "2026-12-04",
+      "url": "https://www.brownejacobson.com/insights/2026-in-review-property-law-lessons-for-retail-and-supply-chain-businesses",
+      "title": "Browne Jacobson 2026 review for retail/supply chain: conditional agreements for long leases of new stores and warehouses can be CCRs, tenant as grantee",
+      "status": "roundup",
+      "page": "/news/contractual-control-watch-2026-12-07/"
+    },
+    {
+      "date": "2026-12-04",
+      "url": "https://www.brownejacobson.com/insights/contractual-control-rights-what-retail-and-supply-chain-businesses-need-to-know",
+      "title": "Browne Jacobson standalone update for retail and supply chain (could not be read: fetch blocked; recheck)",
+      "status": "logged"
+    },
+    {
+      "date": "2026-12-03",
+      "url": "https://ellisjones.co.uk/news/practice-guide-84-contractual-control-rights",
+      "title": "Ellis Jones PG 84 explainer (updated 3 Dec; rehash)",
+      "status": "ignored"
+    },
+    {
+      "date": "2026-12-02",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-02:newsml_RSB4931Fa:0-reg-berkeley-group-hldgs-trading-statement/",
+      "title": "Berkeley Group trading update: land holdings and viability (no contractual control content; interims due 9 Dec)",
+      "status": "ignored"
+    },
+    {
+      "date": "2026-12-03",
+      "url": "https://land.tech/blog/topic/product-update",
+      "title": "LandTech blog on brownfield BNG exemption (no contractual control content)",
       "status": "ignored"
     }
   ]
