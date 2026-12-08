@@ -1,6 +1,6 @@
 {
   "_about": "LandControl daily watch log. Every source the daily scan has seen, so nothing is covered twice. Not served on the site. Status: published | tracker | roundup | logged | ignored.",
-  "lastRun": "2026-12-07",
+  "lastRun": "2026-12-08",
   "items": [
     {
       "date": "2026-06-08",
@@ -263,6 +263,18 @@
       "date": "2026-12-03",
       "url": "https://land.tech/blog/topic/product-update",
       "title": "LandTech blog on brownfield BNG exemption (no contractual control content)",
+      "status": "ignored"
+    },
+    {
+      "date": "2026-12-08",
+      "url": "https://hmlandregistry.blog.gov.uk/2026/12/08/making-form-ll-certificates-simpler-electronic-signatures-now-accepted/",
+      "title": "HMLR blog 8 Dec: e-signatures accepted on Form LL certificates (no contractual control content)",
+      "status": "ignored"
+    },
+    {
+      "date": "2026-11-16",
+      "url": "https://www.gov.uk/guidance/hm-land-registry-new-reporting-rules-for-contractual-control-rights#2026-11-16",
+      "title": "HMLR reporting rules guidance updated 16 Nov: link to PG 84 added (housekeeping, no new substance)",
       "status": "ignored"
     }
   ]
