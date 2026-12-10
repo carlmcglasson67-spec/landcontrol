@@ -1,6 +1,6 @@
 {
   "_about": "LandControl daily watch log. Every source the daily scan has seen, so nothing is covered twice. Not served on the site. Status: published | tracker | roundup | logged | ignored.",
-  "lastRun": "2026-12-09",
+  "lastRun": "2026-12-10",
   "items": [
     {
       "date": "2026-06-08",
@@ -244,8 +244,8 @@
     {
       "date": "2026-12-04",
       "url": "https://www.brownejacobson.com/insights/contractual-control-rights-what-retail-and-supply-chain-businesses-need-to-know",
-      "title": "Browne Jacobson standalone update for retail and supply chain (could not be read: fetch blocked; recheck)",
-      "status": "logged"
+      "title": "Browne Jacobson standalone update for retail and supply chain (read 10 Dec: same agreement-for-lease/tenant-as-grantee angle already used in the 7 Dec roundup via the firm's 2026 review; no new information)",
+      "status": "ignored"
     },
     {
       "date": "2026-12-03",
