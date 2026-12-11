@@ -1,6 +1,6 @@
 {
   "_about": "LandControl daily watch log. Every source the daily scan has seen, so nothing is covered twice. Not served on the site. Status: published | tracker | roundup | logged | ignored.",
-  "lastRun": "2026-12-10",
+  "lastRun": "2026-12-11",
   "items": [
     {
       "date": "2026-06-08",
@@ -275,6 +275,12 @@
       "date": "2026-11-16",
       "url": "https://www.gov.uk/guidance/hm-land-registry-new-reporting-rules-for-contractual-control-rights#2026-11-16",
       "title": "HMLR reporting rules guidance updated 16 Nov: link to PG 84 added (housekeeping, no new substance)",
+      "status": "ignored"
+    },
+    {
+      "date": "2026-11-20",
+      "url": "https://hmlandregistry.blog.gov.uk/2026/11/20/estate-agents-spot-local-land-charges-before-listing/",
+      "title": "HMLR blog: estate agents and local land charges (off-topic)",
       "status": "ignored"
     }
   ]
